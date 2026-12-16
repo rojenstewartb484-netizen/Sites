@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F2A44">
+<title>77 Birch Court, Unit 4 | Riverside Heights, Sacramento | $315,000</title>
+<meta name="description" content="77 Birch Court, Unit 4, Riverside Heights, Sacramento. 2 bed, 1 bath condo, 980 sq ft, $315,000. Dana Reyes, Reyes Home Group, (555) 014-2290.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/front.jpg">
+<style>
+:root {
+  --navy: #1F2A44;
+  --gold: #C9A227;
+  --white: #FFFFFF;
+  --mist: #F3F4F7;
+  --slate: #5B6478;
+  --serif: "Libre Caslon Text", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bar-height: 72px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: var(--navy); -webkit-text-size-adjust: 100%; }
+
+main { background: var(--white); }
+
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--navy);
+  background: var(--navy);
+  padding-bottom: calc(var(--bar-height) + env(safe-area-inset-bottom));
+}
+
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto; }
+
+/* Hero */
+.hero { background: var(--navy); color: var(--white); }
+
+.hero-figure { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: var(--mist); }
+
+.tag {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+}
+
+.hero-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px 20px 32px;
+  border-top: 4px solid var(--gold);
+}
+
+.location {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2rem, 8vw, 3rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.price {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(2.25rem, 10vw, 3.25rem);
+  line-height: 1;
+  color: var(--gold);
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  justify-content: start;
+  gap: 0;
+  list-style: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  padding-top: 16px;
+}
+
+.specs li {
+  display: flex;
+  flex-direction: column;
+  padding: 0 16px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.specs li:first-child { padding-left: 0; border-left: 0; }
+
+.specs strong {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+.specs span { font-size: 13px; color: rgba(255, 255, 255, 0.72); }
+
+/* Sections */
+section { padding: 44px 20px; }
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+h2::before { content: ""; width: 28px; height: 3px; background: var(--gold); flex: none; }
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  list-style: none;
+}
+
+.features li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--mist);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.features li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  flex: none;
+}
+
+.photos-section { background: var(--mist); }
+
+.gallery { display: grid; grid-template-columns: 1fr; gap: 16px; }
+
+.gallery figure { display: flex; flex-direction: column; background: var(--white); }
+
+.gallery .frame { aspect-ratio: 3 / 2; overflow: hidden; background: var(--mist); }
+
+figcaption {
+  padding: 12px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+/* Contact */
+.contact { background: var(--navy); color: var(--white); }
+
+.contact h2 { color: var(--white); }
+
+.agent { display: flex; flex-direction: column; gap: 4px; }
+
+.agent-name { font-family: var(--serif); font-size: 1.75rem; line-height: 1.2; }
+
+.agent-company { color: rgba(255, 255, 255, 0.72); }
+
+.agent-phone {
+  margin-top: 12px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--gold);
+  text-decoration: none;
+  align-self: flex-start;
+}
+
+.agent-phone:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Sticky call bar */
+.call-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: var(--navy);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.call {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 480px;
+  min-height: 52px;
+  margin: 0 auto;
+  background: var(--gold);
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.call svg { width: 20px; height: 20px; flex: none; }
+
+.call:hover { filter: brightness(1.06); }
+
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.call:focus-visible { outline-color: var(--white); }
+
+@media (min-width: 640px) {
+  .features { grid-template-columns: repeat(2, 1fr); }
+  .gallery { grid-template-columns: repeat(3, 1fr); }
+  section { padding: 56px 32px; }
+}
+
+@media (min-width: 900px) {
+  .hero .wrap { display: grid; grid-template-columns: 1.35fr 1fr; }
+  .hero-figure { aspect-ratio: auto; min-height: 520px; }
+  .hero-body {
+    justify-content: center;
+    gap: 20px;
+    padding: 48px 40px;
+    border-top: 0;
+    border-left: 4px solid var(--gold);
+  }
+  section { padding: 72px 40px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-body > * { animation: rise 0.6s ease-out both; }
+  .hero-body > *:nth-child(2) { animation-delay: 0.08s; }
+  .hero-body > *:nth-child(3) { animation-delay: 0.16s; }
+  .hero-body > *:nth-child(4) { animation-delay: 0.24s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <figure class="hero-figure">
+      <img src="images/front.jpg" width="1412" height="938" alt="Front of 77 Birch Court" fetchpriority="high">
+      <figcaption class="tag">Front</figcaption>
+    </figure>
+    <div class="hero-body">
+      <p class="location">Riverside Heights, Sacramento</p>
+      <h1>77 Birch Court, Unit 4</h1>
+      <p class="price">$315,000</p>
+      <ul class="specs" aria-label="Property details">
+        <li><strong>2</strong><span>Bed</span></li>
+        <li><strong>1</strong><span>Bath</span></li>
+        <li><strong>980</strong><span>Sq ft</span></li>
+        <li><strong>Condo</strong><span>Type</span></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 id="features-title">Features</h2>
+      <ul class="features">
+        <li>New floors 2024</li>
+        <li>East-facing balcony</li>
+        <li>1 parking space</li>
+        <li>HOA fee includes water</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="photos-section" aria-labelledby="photos-title">
+    <div class="wrap">
+      <h2 id="photos-title">Photos</h2>
+      <div class="gallery">
+        <figure>
+          <div class="frame"><img src="images/living-room.jpg" width="1413" height="939" alt="Living room" loading="lazy" decoding="async"></div>
+          <figcaption>Living room</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="images/kitchen.jpg" width="1411" height="938" alt="Kitchen" loading="lazy" decoding="async"></div>
+          <figcaption>Kitchen</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="images/balcony.jpg" width="1412" height="936" alt="Balcony" loading="lazy" decoding="async"></div>
+          <figcaption>Balcony</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Contact</h2>
+      <div class="agent">
+        <p class="agent-name">Dana Reyes</p>
+        <p class="agent-company">Reyes Home Group</p>
+        <a class="agent-phone" href="tel:+15550142290">(555) 014-2290</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="call-bar">
+  <a class="call" href="tel:+15550142290" aria-label="Call Dana Reyes at (555) 014-2290">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call Dana Reyes &middot; (555) 014-2290
+  </a>
+</div>
+
+</body>
+</html>
